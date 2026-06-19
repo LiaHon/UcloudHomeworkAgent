@@ -1,0 +1,7 @@
+.auth/
+.DS_Store
+node_modules/
+reports/
+outputs/
+.env
+*.log

@@ -1,0 +1,20 @@
+{
+  "name": "bupt-ucloud-assignment-agent",
+  "version": "0.1.0",
+  "description": "A single-purpose AI agent for listing, sorting, uploading, and confirming BUPT uCloud assignments.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "login": "node src/cli.js login",
+    "list": "node src/cli.js list",
+    "debug": "node src/cli.js debug",
+    "agent": "node src/aiCli.js",
+    "upload": "node src/cli.js upload",
+    "test": "node --test test/*.test.js",
+    "check": "node --check src/cli.js && node --check src/aiCli.js && node --check src/aiRuntime.js && node --check src/aiClient.js && node --check src/agent.js && node --check src/tools/ucloudTools.js && node --check src/backendMetadata.js"
+  },
+  "dependencies": {
+    "playwright": "^1.53.0"
+  },
+  "devDependencies": {}
+}
