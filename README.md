@@ -107,9 +107,3 @@ The model is not allowed to call the final submit tool. After upload, the local 
 - If the platform layout changes, update `config/selectors.json`.
 - Course names are resolved through uCloud APIs by matching assignment IDs against each course's assignment list, not by keyword guessing.
 
-## Recommended Screenshots For Report
-
-1. Assignment list sorted by due date.
-2. The agent terminal output showing matched assignment.
-3. File upload page after upload.
-4. Final success page after confirmed submission.
